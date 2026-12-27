@@ -1,0 +1,11 @@
+streamlit>=1.37
+earthengine-api>=1.0
+folium>=0.17
+streamlit-folium>=0.22
+geopy>=2.4
+matplotlib>=3.8
+pandas>=2.0
+reportlab>=4.0
+openpyxl>=3.1
+requests>=2.31
+pillow>=10.1
